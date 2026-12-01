@@ -1,0 +1,7 @@
+build/
+build-coverage/
+*.gcda
+*.gcov
+*.gcno
+*.o
+*.out
